@@ -1,6 +1,3 @@
--- 第四周第 3 题：用 FROM 子查询统计订单数量
-
--- 显示订单数大于 1 的顾客
 USE tpch;
 
 SELECT C.name, T.order_count
